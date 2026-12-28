@@ -9,6 +9,11 @@
     <RootNamespace>NotDefteri</RootNamespace>
   </PropertyGroup>
 
+  <!-- Ornekler ayrı bir konsol projesi, uygulamaya dahil edilmez. -->
+  <ItemGroup>
+    <Compile Remove="Ornekler/**;Test/**" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="Guna.UI2.WinForms" Version="2.0.4.6" />
     <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
